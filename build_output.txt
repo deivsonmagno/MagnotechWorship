@@ -1,0 +1,187 @@
+
+> temp-app@0.1.0 build
+> next build
+
+   Ôû▓ Next.js 15.5.14
+   - Environments: .env.local
+
+   Creating an optimized production build ...
+ Ô£ô Compiled successfully in 19.3s
+   Linting and checking validity of types ...
+
+./src/app/(dashboard)/dashboard/actions.ts
+4:45  Warning: 'format' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./src/app/(dashboard)/dashboard/page.tsx
+20:10  Warning: 'cn' is defined but never used.  @typescript-eslint/no-unused-vars
+99:27  Warning: 'i' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./src/app/(dashboard)/escalas/actions.ts
+5:10  Warning: 'ScaleMember' is defined but never used.  @typescript-eslint/no-unused-vars
+5:23  Warning: 'Scale' is defined but never used.  @typescript-eslint/no-unused-vars
+48:51  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+132:17  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/app/(dashboard)/escalas/page.tsx
+5:3  Warning: 'CalendarDays' is defined but never used.  @typescript-eslint/no-unused-vars
+7:3  Warning: 'Filter' is defined but never used.  @typescript-eslint/no-unused-vars
+42:10  Warning: 'Card' is defined but never used.  @typescript-eslint/no-unused-vars
+42:16  Warning: 'CardContent' is defined but never used.  @typescript-eslint/no-unused-vars
+49:46  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/app/(dashboard)/presenca/actions.ts
+142:17  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+166:50  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+183:17  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+204:17  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/app/(dashboard)/presenca/page.tsx
+10:3  Warning: 'CalendarDays' is defined but never used.  @typescript-eslint/no-unused-vars
+12:3  Warning: 'CheckCircle2' is defined but never used.  @typescript-eslint/no-unused-vars
+13:3  Warning: 'AlertTriangle' is defined but never used.  @typescript-eslint/no-unused-vars
+36:10  Warning: 'cn' is defined but never used.  @typescript-eslint/no-unused-vars
+44:46  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+48:60  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+64:59  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+219:34  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/app/(dashboard)/relatorios/actions.ts
+8:3  Warning: 'AttendanceSummary' is defined but never used.  @typescript-eslint/no-unused-vars
+71:30  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+106:24  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+164:9  Warning: 'trend' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+179:90  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+236:34  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+261:33  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/app/(dashboard)/relatorios/page.tsx
+14:3  Warning: 'Loader2' is defined but never used.  @typescript-eslint/no-unused-vars
+50:10  Warning: 'Badge' is defined but never used.  @typescript-eslint/no-unused-vars
+52:10  Warning: 'cn' is defined but never used.  @typescript-eslint/no-unused-vars
+58:42  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+82:6  Warning: React Hook React.useCallback has a missing dependency: 'toast'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+
+./src/components/attendance/attendance-form-sheet.tsx
+16:3  Warning: 'Save' is defined but never used.  @typescript-eslint/no-unused-vars
+17:3  Warning: 'Trash2' is defined but never used.  @typescript-eslint/no-unused-vars
+43:28  Warning: 'AttendanceListStatus' is defined but never used.  @typescript-eslint/no-unused-vars
+58:10  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+72:48  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+153:25  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+157:83  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+172:39  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+249:65  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+291:41  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/components/attendance/attendance-history-modal.tsx
+24:10  Warning: 'ptBR' is defined but never used.  @typescript-eslint/no-unused-vars
+34:48  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/components/attendance/attendance-list.tsx
+14:3  Warning: 'MoreVertical' is defined but never used.  @typescript-eslint/no-unused-vars
+21:10  Warning: 'AttendanceFormSheet' is defined but never used.  @typescript-eslint/no-unused-vars
+25:11  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+28:25  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+31:42  Warning: 'onRefresh' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./src/components/events/event-filters.tsx
+49:6  Warning: React Hook React.useEffect has a missing dependency: 'onFilterChange'. Either include it or remove the dependency array. If 'onFilterChange' changes too often, find the parent component that defines it and wrap that definition in useCallback.  react-hooks/exhaustive-deps
+
+./src/components/events/event-form-sheet.tsx
+43:21  Warning: 'EventType' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./src/components/events/events-table.tsx
+11:3  Warning: 'AlertCircle' is defined but never used.  @typescript-eslint/no-unused-vars
+56:75  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/components/layout/sidebar.tsx
+28:9  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/components/reports/report-components.tsx
+64:50  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+100:56  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+147:85  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/components/scales/scale-form-sheet.tsx
+79:58  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+84:42  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+226:68  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+230:52  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+255:52  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+314:56  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/components/scales/scale-list.tsx
+10:3  Warning: 'Edit' is defined but never used.  @typescript-eslint/no-unused-vars
+12:3  Warning: 'ChevronRight' is defined but never used.  @typescript-eslint/no-unused-vars
+35:11  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+176:53  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/components/ui/button.tsx
+57:35  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/components/ui/dropdown-menu.tsx
+19:35  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/components/ui/popover.tsx
+14:35  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/components/ui/sheet.tsx
+16:35  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/components/ui/toaster.tsx
+4:40  Warning: 'Info' is defined but never used.  @typescript-eslint/no-unused-vars
+4:46  Warning: 'AlertTriangle' is defined but never used.  @typescript-eslint/no-unused-vars
+14:81  Warning: 'onOpenChange' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./src/components/ui/tooltip.tsx
+26:35  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/hooks/use-toast.ts
+19:7  Warning: 'actionTypes' is assigned a value but only used as a type.  @typescript-eslint/no-unused-vars
+
+./src/lib/export-utils.ts
+6:35  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+28:40  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+71:45  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/lib/share-utils.ts
+2:10  Warning: 'ptBR' is defined but never used.  @typescript-eslint/no-unused-vars
+9:43  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+9:57  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+19:25  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+32:48  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+32:62  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+48:25  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+57:44  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+info  - Need to disable some ESLint rules? Learn more here: https://nextjs.org/docs/app/api-reference/config/eslint#disabling-rules
+   Collecting page data ...
+   Generating static pages (0/12) ...
+   Generating static pages (3/12) 
+   Generating static pages (6/12) 
+   Generating static pages (9/12) 
+ Ô£ô Generating static pages (12/12)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                                 Size  First Load JS
+Ôöî Ôùï /                                      128 B         102 kB
+Ôö£ Ôùï /_not-found                             1 kB         103 kB
+Ôö£ ãÆ /dashboard                           1.19 kB         120 kB
+Ôö£ Ôùï /escalas                             9.97 kB         309 kB
+Ôö£ Ôùï /eventos                             29.2 kB         331 kB
+Ôö£ Ôùï /integrantes                         11.5 kB         306 kB
+Ôö£ Ôùï /login                               3.05 kB         123 kB
+Ôö£ Ôùï /presenca                            9.15 kB         255 kB
+Ôöö Ôùï /relatorios                           261 kB         394 kB
++ First Load JS shared by all             102 kB
+  Ôö£ chunks/255-ce5b5dc0b5b8f3aa.js       45.7 kB
+  Ôö£ chunks/4bd1b696-409494caf8c83275.js  54.2 kB
+  Ôöö other shared chunks (total)           2.1 kB
+
+
+ãÆ Middleware                             86.8 kB
+
+Ôùï  (Static)   prerendered as static content
+ãÆ  (Dynamic)  server-rendered on demand
+
